@@ -1,0 +1,8 @@
+replicaCount: 1
+image:
+  repository: my-flask-app
+  tag: "1.0"
+  pullPolicy: Never
+redisImage:
+  repository: redis
+  tag: "alpine"
