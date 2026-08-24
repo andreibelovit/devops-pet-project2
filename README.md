@@ -1,7 +1,7 @@
 # Python + Redis via Docker Compose & Helm (Minikube)
 
 ## About this project
-I created this repository specifically for the DevOps position application at **РА Дельта**. 
+I created this repository specifically for the Monitoring Systems Engineer position application at **SOFTSWISS**. 
 As a Systems Administrator transitioning into DevOps, I wanted to prove that I don't just read about technologies—I implement them. I built this from scratch to demonstrate my ability to learn new orchestration tools quickly and write clean configuration files.
 
 ## What is inside?
